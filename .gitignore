@@ -1,0 +1,7 @@
+.venv
+.zed
+/output/raw/**
+/output/active/**
+/repos/**
+/RefactoringMiner/**
+**/__pycache__/*
